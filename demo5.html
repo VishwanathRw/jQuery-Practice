@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="in1"> <br>
+    <p id="p1"></p> <br>
+    <input type="text" name="" id="in2"> <br> 
+    <p id="p2"></p> <br>
+    <button>Click Me</button>
+    <script src="js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                var x = $("#in1").val()
+                    $("#p1").text(x)
+
+                var y = $("#in2").val()
+                    $("#p2").text(y)
+            })    
+        })
+    </script>
+
+</body>
+</html>
