@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>City</th>
+            <th>Mobile</th>
+        </tr>
+        <tr>
+            <td>Asmit</td>
+            <td>GKP</td>
+            <td>9794012141</td>
+        </tr>
+         <tr>
+            <td>Adesh Chor </td>
+            <td>Lucknow</td>
+            <td>9794012141</td>
+        </tr>
+         <tr>
+            <td>Vishwanath</td>
+            <td>Delhi</td>
+            <td>9794012141</td>
+        </tr>
+         <tr>
+            <td>Sauchin Pila Chawal</td>
+            <td>Delhi</td>
+            <td>9794012141</td>
+        </tr>
+    </table> <br>
+    <script src="js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+             $("tr:gt(0)").click(function(){
+                var s = confirm("Are You Sure Want to Hide This Row")
+                if(s==true)
+             {
+                $(this).hide("fast")
+                alert("Your Row Hidden Successfully ")
+             }
+             })
+        })
+    </script>
+
+</body>
+</html>

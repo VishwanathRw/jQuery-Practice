@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+</head>
+<body>
+   <center>
+     <div>
+        <img src="/img/19.jpg" class="img-thumbnall w-25 p-3 shadow-lg"  alt="">
+    </div>
+    <button class="btn btn-warning btn1">slide Up</button>
+    <button class="btn btn-warning btn2">slide Down</button>
+    <button class="btn btn-warning btn3">slide Toggle</button>
+    <button class="btn btn-warning btn4">Fade In</button>
+    <button class="btn btn-warning btn5">Fade Out</button>
+    <button class="btn btn-warning btn6">Fade Toggle</button>
+   </center>
+
+   <script src="/js/jquery-4.1.0.js"></script>
+   <script>
+    $(document).ready(function(){
+        $(".btn1").click(function(){
+            $("img").delay(2000).slideUp(1000)
+        })
+        $(".btn2").click(function(){
+            $("img").slideDown(1000)
+
+        })
+        $(".btn3").click(function(){
+            $("img").slideToggle(1000)
+        })
+        $(".btn4").click(function(){
+            $("img").fadeIn(5000)
+
+        })
+        $(".btn5").click(function(){
+            $("img").fadeOut(5000)
+        })
+        $(".btn6").click(function(){
+            $("img").fadeToggle(5000)
+
+        })
+    })
+   </script>
+
+</body>
+</html>

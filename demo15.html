@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a{
+            height: 150px;
+            width: 150px;
+            margin: 10px;
+           border: 5px solid red;
+            border-radius: 50px;
+        }
+        .imgBig{
+            width: 300px;
+            height: 300px;
+            border: 5px solid skyblue; 
+            border-radius: 50px;          
+        }
+    </style>
+</head>
+<body>
+   <center>
+     <img src="img/07.jpg" alt="" class="a"> 
+    <!-- <button id="btn1">Hide</button>  -->
+    <img src="img/08.jpg" alt="" class="a"> 
+    <!-- <button id="btn2">Show</button>  -->
+    <img src="img/12.jpg" alt="" class="a"> 
+    <!-- <button id="btn3">Toggle</button>  -->
+    <img src="img/10.jpg" alt="" class="a"> 
+    <!-- <button id="btn4">Display None</button>   -->
+    <img src="img/11.jpg" alt="" class="a">  <br>
+    <!-- <button id="btn5">Display Show</button> -->
+     <img src="img/13.jpg" class="imgBig" alt="">
+   </center>
+    <script src="js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+          $("img").mouseenter(function(){
+            var x = $(this).attr("src")
+            $(".imgBig").attr("src",x)
+          })
+          $("img").mouseleave(function(){
+            $(".imgBig").attr("src","img/13.jpg")
+          })
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="/css/bootstrap.css">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <script src="/js/jquery-4.1.0.js"></script>
+</head>
+<body>
+    <input type="text" name="" id="">
+    <button disabled>Save</button>
+    <p></p>
+    <script>
+        /*
+        $(document).ready(function(){
+            $("input").focus(function(){
+                var x = $(this).val()
+                $("p").html("<b>Input  value is : </b>"+x)
+            })
+        })
+        
+        $(document).ready(function(){
+            $("input").blur(function(){
+                var x = $(this).val()
+                $("p").html("<b>Input  value is : </b>"+x)
+            })
+        })
+        
+        $(document).ready(function(){
+            $("input").keypress(function(){
+                var x = $(this).val()
+                $("p").html("<b>Input  value is : </b>"+x)
+            })
+        })
+        */
+        $(document).ready(function(){
+            $("input").keyup(function(){
+                var x = $(this).val()
+                if(x.length !=0)
+            {
+                $("button").prop("disabled",false)
+                 $(this).css("border","5px solid blue")
+            }
+            else
+             {
+                $("button").prop("disabled",true)
+                $(this).css("border","5px solid red")
+            }
+            })
+        })
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Record - jQuery Methods</title>
+
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+    <h2 class="text-center mb-4">Student Details</h2>
+
+    <!-- Buttons -->
+
+    <div class="text-center mb-4">
+
+        <button class="btn btn-primary" id="btn1">Append</button>
+
+        <button class="btn btn-secondary" id="btn2">Prepend</button>
+
+        <button class="btn btn-warning" id="btn3">After</button>
+
+        <button class="btn btn-success" id="btn4">Before</button>
+
+        <button class="btn btn-dark" id="btn5">Empty</button>
+
+        <button class="btn btn-danger" id="btn6">Remove</button>
+
+    </div>
+
+
+    <!-- Student Table -->
+<div class="container mt-4">
+
+    <h2 class="text-center mb-3">Student Details</h2>
+
+    <table class="table table-bordered table-striped table-hover text-center" id="studentTable">
+
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>City</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr><td>1</td><td>Rahul</td><td>BCA</td><td>Gorakhpur</td><td>85</td></tr>
+            <tr><td>2</td><td>Amit</td><td>B.Tech</td><td>Lucknow</td><td>78</td></tr>
+            <tr><td>3</td><td>Rohit</td><td>MCA</td><td>Kanpur</td><td>90</td></tr>
+            <tr><td>20</td><td>Harsh</td><td>B.Tech</td><td>Lucknow</td><td>87</td></tr>
+
+        </tbody>
+
+    </table>
+
+</div>
+ 
+
+<script src="/js/jquery-4.1.0.js"></script>
+<script>
+    $(document).ready(function(){
+        var row = "<tr><td>N</td><td>Row Data</td><td>ABC</td><td>XYZ</td><td>87</td></tr>"
+        $("#btn1").click(function(){
+            $("table").append(row)
+        })
+        $("#btn2").click(function(){
+             $("table").prepend(row)
+        })
+        $("#btn3").click(function(){
+            $("tr:first").after(row)
+        })
+        $("#btn4").click(function(){
+            $("tr:last").before(row)
+        })
+        $("#btn5").click(function(){
+           $("td").empty()
+        })
+        $("#btn6").click(function(){
+            $("table").remove()
+        })
+    })
+</script>
+
+</body>
+</html>

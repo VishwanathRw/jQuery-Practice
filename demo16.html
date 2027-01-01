@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Gallery Modal</title>
+
+    <link rel="stylesheet" href="/css/bootstrap.css">
+
+    <style>
+        .a {
+            height: 150px;
+            width: 150px;
+            margin: 10px;
+            border: 5px solid red;
+            border-radius: 20px;
+            float: left;
+            object-fit: cover;
+            cursor: pointer;
+        }
+
+        #outer {
+            height: 100vh;
+            width: 100%;
+            background: rgba(0,0,0,0.6);
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: none;
+
+            justify-content: center;
+            align-items: center;
+        }
+
+        #modal {
+            height: 550px;
+            width: 700px;
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        #modal img {
+            height: 450px;
+            width: 100%;
+            object-fit: contain;
+        }
+
+        #close {
+            float: right;
+            cursor: pointer;
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2 class="text-center">Image Gallery</h2>
+
+    <img src="img/07.jpg" class="a gallery" alt="Image 1">
+    <img src="img/08.jpg" class="a gallery" alt="Image 2">
+    <img src="img/12.jpg" class="a gallery" alt="Image 3">
+    <img src="img/10.jpg" class="a gallery" alt="Image 4">
+    <img src="img/11.jpg" class="a gallery" alt="Image 5">
+    <img src="img/13.jpg" class="a gallery" alt="Image 6">
+
+    <!-- Modal Popup -->
+
+    <div id="outer">
+        <div id="modal">
+            <p>
+                <b>Image Gallery</b>
+                <b id="close" class="text-danger">X</b>
+            </p>
+            <img src="/img/23.jpg" alt="Preview Image">
+        </div>
+    </div>
+    <script src="/js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function() {
+            // Open Modal
+            $(".gallery").click(function() {
+                var path = $(this).attr("src");
+                $("#modal img").attr("src", path);
+                $("#outer").css("display", "flex");
+            });
+            // Close Modal
+            $("#close").click(function() {
+                $("#outer").hide();
+            });
+            // Close Modal by clicking outside
+            $("#outer").click(function() {
+                $("#outer").hide();
+            });
+            // Prevent modal close when clicking inside
+            $("#modal").click(function(event) {
+                event.stopPropagation();
+            });
+        });
+
+    </script>
+
+</body>
+</html>

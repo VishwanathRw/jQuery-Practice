@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div
+        {
+            height: 200px;
+            width: 200px;
+            border: 10px solid burlywood;
+            line-height: 200px;
+            text-align: center;
+            font-size: 50px;
+            color: gray;
+            float: left;
+            margin: 20px;
+            transition: all 1s;
+
+        }
+        .a
+        {
+            transform: rotate(360deg);
+            transition: all 0.5s;
+            color: aqua;
+            background: yellowgreen;
+            border:  10px groove yellow;
+        }
+          .b
+        {
+            transform: rotate(-360deg);
+            transition: all 0.5s;
+            color: aqua;
+            background: yellowgreen;
+            border:  10px groove green;
+        }
+    </style>
+</head>
+<body>
+    <div id="dv1">1</div>
+    <div id="dv2">2</div>
+    <div id="dv3">3</div>
+    <div id="dv4">4</div> <br> 
+    <button id="btn1">Add Class</button> <br> <br>
+    <button id="btn2">Remove Class</button> <br> <br>
+    <button id="btn3">Toggle Class</button> <br> <br>
+    <script src="/js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+                $("#dv1,#dv3").addClass("a")
+                $("#dv2,#dv4").addClass("b")
+                
+            })
+               $("#btn2").click(function(){
+                  $("#dv1,#dv3").removeClass("a")
+                $("#dv2,#dv4").removeClass("b")
+            })
+               $("#btn3").click(function(){
+                  $("#dv1,#dv3").toggleClass("a")
+                $("#dv2,#dv4").toggleClass("b")
+                
+            })
+        })
+    </script>
+</body>
+</html>

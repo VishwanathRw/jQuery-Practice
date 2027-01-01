@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="checkbox" name="" id=""> please Follow <a href="#"> Terms and Condition..</a>
+    <button disabled>Click me</button>
+    <script src="/js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("input").change(function(){
+                var s = $("button").prop("disabled")
+                if(s==true)
+            {
+                $("button").prop("disabled",false)
+            }
+            else
+            {
+                $("button").prop("disabled",true)
+                alert("please Follow Terms and Condition")
+            }
+
+            })   
+        })
+    </script>
+</body>
+</html>

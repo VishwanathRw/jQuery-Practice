@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            height: 150px;
+            width: 150px;
+            margin: 10px;
+           
+            border-radius: 50px;
+           
+
+        }
+    </style>
+</head>
+<body>
+    <img src="img/07.jpg" alt="" id="img1"> 
+    <button id="btn1">Hide</button> 
+    <img src="img/08.jpg" alt="" id="img2"> 
+    <button id="btn2">Show</button> 
+    <img src="img/12.jpg" alt="" id="img3"> 
+    <button id="btn3">Toggle</button> 
+    <img src="img/10.jpg" alt="" id="img4"> 
+    <button id="btn4">Display None</button>  
+    <img src="img/11.jpg" alt="" id="img5"> 
+    <button id="btn5">Display Show</button>
+    <script src="js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+                $("#img1").hide(2500)
+                 $("#img2").hide(2000)
+                  $("#img3").hide(1500)
+                  $("#img4").hide(1000)
+                  $("#img5").hide(500)
+            })
+             $("#btn2").click(function(){
+                $("#img2").show("fast")
+                 $("#img4").show("fast")
+            })
+             $("#btn3").click(function(){
+                $("#img3").toggle(1500)
+                 $("#img5").toggle(500)
+            })
+             $("#btn4").click(function(){
+                $("#img4").css("display","none")
+                 $("#img1").css("display","none")
+            })
+             $("#btn5").click(function(){
+                $("#img5").css("display","block")
+                 $("#img3").css("display","block")
+            })
+        })
+    </script>
+</body>
+</html>

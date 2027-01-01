@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Techpile Technology</p>
+    <button id="btn1">Single CSS</button>
+    <button id="btn2">Multiple CSS</button>
+    <script src="js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+                $("p").css("background","Blue")
+                $("p").css("color","red")
+                $("p").css("border","10px solid black")
+            })
+            $("#btn2").click(function(){
+                $("p").css({
+                    "height":"100px",
+                    "width":"100px",
+                    "background":"red",
+                    "border":"10px solid yellow"
+                })
+            })
+        })
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>City</th>
+            <th>Mobile</th>
+        </tr>
+        <tr>
+            <td>Asmit</td>
+            <td>GKP</td>
+            <td>9794012141</td>
+        </tr>
+         <tr>
+            <td>Adesh Chor </td>
+            <td>Lucknow</td>
+            <td>9794012141</td>
+        </tr>
+         <tr>
+            <td>Vishwanath</td>
+            <td>Delhi</td>
+            <td>9794012141</td>
+        </tr>
+         <tr>
+            <td>Sauchin Pila Chawal</td>
+            <td>Delhi</td>
+            <td>9794012141</td>
+        </tr>
+    </table> <br>
+    <button>Set Style</button>
+
+    <script src="/js/jquery-4.1.0.js"></script>
+    <script>
+        $(document).ready(function(){
+           $("button").click(function(){
+             $("tr:odd").css({
+                "background":"red",
+                 "color":"white"
+                })
+            $("tr:even").css({
+                "background":"yellow",
+                 "color":"black"
+                })
+            $("tr:eq(2)").css({
+                "background":"green",
+                "color":"red"
+                })
+            $("tr:eq(1)").css({
+                "background":"blue",
+                "color":"orange"
+            })
+             $("tr:lt(2)").css({
+                "background":"orange",
+                "color":"green"
+            })
+             $("tr:gt(2)").css({
+                "background":"black",
+                "color":"white"
+            })
+             $("tr:eq(2)").css({
+                "background":"blue",
+                "color":"orange"
+            })
+            
+            
+           })
+        })
+    </script>
+</body>
+</html>
